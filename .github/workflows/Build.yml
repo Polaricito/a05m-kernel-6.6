@@ -42,7 +42,7 @@ jobs:
         run: |
           pip install gdown
           for i in 1 2 3; do
-            gdown "https://drive.google.com/uc?id=1um0sIcncTeqVkAE28DwKHlPv1427T5Nb" -O toolchain.tar.gz && break
+            gdown "https://drive.google.com/file/d/1Ik_xQml80-ngCyMD_kjpMw2nRUfqxpM1" -O toolchain.tar.gz && break
             sleep 10
           done
           test -s toolchain.tar.gz
